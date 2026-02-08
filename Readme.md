@@ -11,5 +11,5 @@ Api Gateway
     - redis session
 
 Micro Services
-    - Auth    
-    - User
+- Auth    
+- User
