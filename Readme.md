@@ -10,6 +10,6 @@ Api Gateway
     - jwt
     - redis session
 
-- Services
+Micro Services
     - Auth    
     - User
